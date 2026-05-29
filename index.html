@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Get your vehicle running like new with our comprehensive repair services. Jr Sánchez Auto Service — expert auto repair in Raleigh, NC. Over 10 years of experience.">
+<meta name="author" content="Jr Sánchez Auto Service">
+<meta name="robots" content="follow, index, max-snippet:-1, max-image-preview:large">
+<meta property="og:title" content="Jr Sánchez Auto Service | Expert Auto Repair | Raleigh, NC">
+<meta property="og:description" content="Get your vehicle running like new with our comprehensive repair services. Oil changes, brake repairs, tire rotations, and more.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Jr Sánchez Auto Service">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jr Sánchez Auto Service | Expert Auto Repair | Raleigh, NC">
+<meta name="twitter:description" content="Expert auto repair services in Raleigh, NC. Over 10 years serving the community.">
+<meta name="theme-color" content="#CB4154">
+<title>Jr Sánchez Auto Service | Expert Auto Repair | Raleigh, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #CB4154;
+    --red-dark: #a8303f;
+    --red-light: #e05567;
+    --black: #111111;
+    --dark: #1a1a1a;
+    --gray: #444444;
+    --light-gray: #f5f5f5;
+    --mid-gray: #e0e0e0;
+    --white: #ffffff;
+    --font-display: 'Barlow Condensed', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body);
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ===== TOP BAR ===== */
+  .top-bar {
+    background: var(--red);
+    color: var(--white);
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-align: center;
+    padding: 9px 20px;
+    text-transform: uppercase;
+  }
+  .top-bar a {
+    color: white;
+    font-weight: 900;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.45);
+    transition: border-bottom-color 0.2s;
+  }
+  .top-bar a:hover { border-bottom-color: white; }
+
+  /* ===== HEADER ===== */
+  header {
+    background: var(--black);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.5);
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+  .logo {
+    font-family: var(--font-display);
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.1;
+  }
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--red);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+  }
+  .logo-text { display: flex; flex-direction: column; }
+  .logo-name { font-size: 19px; font-weight: 900; color: white; line-height: 1; }
+  .logo-sub {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--red);
+    text-transform: uppercase;
+    line-height: 1;
+    margin-top: 4px;
+  }
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--red);
+    color: white;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 11px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--red-dark); }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 640px;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, #0a0a0a 0%, #1a1a1a 45%, #2a0d12 100%);
+    z-index: 0;
+  }
+  .hero-bg::before {
+    content: '';
+    position: absolute;
+    right: -80px; top: -80px;
+    width: 650px; height: 650px;
+    background: radial-gradient(circle at center, rgba(203,65,84,0.18) 0%, transparent 70%);
+  }
+  .hero-bg::after {
+    content: '';
+    position: absolute;
+    right: 0; bottom: 0;
+    width: 45%; height: 100%;
+    background: repeating-linear-gradient(
+      -52deg,
+      transparent, transparent 20px,
+      rgba(255,255,255,0.012) 20px, rgba(255,255,255,0.012) 21px
+    );
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 24px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 60px;
+    align-items: center;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(203,65,84,0.2);
+    border: 1px solid rgba(203,65,84,0.45);
+    color: #f08090;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 2px;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(50px, 7.5vw, 90px);
+    font-weight: 900;
+    line-height: 0.92;
+    color: var(--white);
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    margin-bottom: 22px;
+  }
+  .hero h1 .accent { color: var(--red); }
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,255,255,0.65);
+    max-width: 520px;
+    margin-bottom: 38px;
+    font-weight: 400;
+    line-height: 1.65;
+  }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 44px; }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--red);
+    color: white;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 16px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: white;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 14px 26px;
+    border: 2px solid rgba(255,255,255,0.28);
+    border-radius: 4px;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--red); background: rgba(203,65,84,0.1); }
+  .hero-trust { display: flex; gap: 28px; flex-wrap: wrap; }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,0.55);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .trust-item .ti { font-size: 18px; }
+
+  /* Hours card */
+  .hero-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 28px 24px;
+    color: white;
+  }
+  .hero-card h3 {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 18px;
+  }
+  .hours-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    gap: 16px;
+  }
+  .hours-row:last-child { border-bottom: none; }
+  .hours-day { color: rgba(255,255,255,0.5); font-weight: 500; }
+  .hours-time { color: rgba(255,255,255,0.85); font-weight: 600; text-align: right; }
+  .hours-closed { color: var(--red) !important; font-weight: 700; }
+  .hero-card-phone {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .hero-card-phone a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+  }
+  .hero-card-phone a:hover { color: var(--red); }
+
+  /* ===== FEATURES STRIP ===== */
+  .features-strip { background: var(--black); }
+  .features-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-left: 1px solid rgba(255,255,255,0.07);
+  }
+  .feature-card {
+    padding: 36px 24px;
+    border-right: 1px solid rgba(255,255,255,0.07);
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    text-align: center;
+    transition: background 0.2s;
+  }
+  .feature-card:hover { background: rgba(203,65,84,0.07); }
+  .feature-icon { font-size: 28px; margin-bottom: 12px; display: block; }
+  .feature-title {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--white);
+    margin-bottom: 8px;
+    display: block;
+    line-height: 1.2;
+  }
+  .feature-desc { font-size: 12px; color: rgba(255,255,255,0.45); line-height: 1.5; }
+
+  /* ===== SHARED SECTION STYLES ===== */
+  .section { padding: 80px 24px; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+  .section-title .sub {
+    display: block;
+    font-size: 0.56em;
+    font-weight: 700;
+    color: var(--gray);
+    letter-spacing: 0.01em;
+    text-transform: none;
+  }
+
+  /* ===== ABOUT ===== */
+  .about-section { background: var(--white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 48px;
+  }
+  .about-card {
+    background: var(--light-gray);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .about-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+  .about-card-img {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 52px;
+    position: relative;
+  }
+  .about-card-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--red);
+  }
+  .story-bg  { background: linear-gradient(135deg, #1a1a1a, #2d0a12); }
+  .services-bg { background: linear-gradient(135deg, #0a1a2d, #1a2d0a); }
+  .guarantee-bg { background: linear-gradient(135deg, #1a0a2d, #2d1a0a); }
+  .about-card-body { padding: 22px; }
+  .about-card-title {
+    font-family: var(--font-display);
+    font-size: 19px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+    color: var(--black);
+  }
+  .about-card-body p { font-size: 14px; color: var(--gray); line-height: 1.7; }
+
+  /* ===== SERVICES ===== */
+  .services-section { background: var(--light-gray); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 48px;
+  }
+  .service-card {
+    background: var(--white);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.12); }
+  .service-img {
+    height: 130px;
+    background: linear-gradient(135deg, #1a1a1a, #2d0a12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    position: relative;
+  }
+  .service-img::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--red); }
+  .service-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+  .service-name {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+    color: var(--black);
+  }
+  .service-desc { font-size: 13px; color: var(--gray); line-height: 1.6; flex: 1; }
+  .service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--red);
+    text-decoration: none;
+    margin-top: 12px;
+  }
+  .services-cta { display: flex; gap: 16px; margin-top: 44px; justify-content: center; }
+
+  /* ===== CONTACT ===== */
+  .contact-section { background: var(--black); color: white; }
+  .contact-section .section-title { color: white; }
+  .contact-section .section-title .sub { color: rgba(255,255,255,0.4); }
+  .contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 48px;
+  }
+  .contact-form { display: flex; flex-direction: column; gap: 16px; }
+  .form-label {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .form-input, .form-textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px;
+    padding: 12px 16px;
+    color: white;
+    font-family: var(--font-body);
+    font-size: 14px;
+    transition: border-color 0.2s, background 0.2s;
+    outline: none;
+  }
+  .form-input:focus, .form-textarea:focus {
+    border-color: var(--red);
+    background: rgba(255,255,255,0.07);
+  }
+  .form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,0.22); }
+  .form-textarea { min-height: 120px; resize: vertical; }
+  .form-submit {
+    background: var(--red);
+    color: white;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    align-self: flex-start;
+  }
+  .form-submit:hover { background: var(--red-dark); transform: translateY(-1px); }
+  .form-submit:disabled { background: #555; cursor: not-allowed; transform: none; }
+
+  /* Success / error messages */
+  .form-msg {
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+  }
+  .form-msg.success { background: rgba(40,167,69,0.2); border: 1px solid rgba(40,167,69,0.4); color: #7de0a0; display: block; }
+  .form-msg.error   { background: rgba(220,53,69,0.2); border: 1px solid rgba(220,53,69,0.4); color: #f08090; display: block; }
+
+  .contact-info { display: flex; flex-direction: column; gap: 30px; }
+  .contact-block h4 {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 12px;
+  }
+  .contact-block p,
+  .contact-block a {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    line-height: 1.7;
+    display: block;
+    transition: color 0.2s;
+  }
+  .contact-block a:hover { color: var(--red); }
+  .phone-big {
+    font-family: var(--font-display) !important;
+    font-size: 34px !important;
+    font-weight: 900 !important;
+    color: white !important;
+    letter-spacing: 0.02em;
+    line-height: 1 !important;
+  }
+  .phone-big:hover { color: var(--red) !important; }
+  .hours-table { width: 100%; border-collapse: collapse; }
+  .hours-table tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .hours-table tr:last-child { border-bottom: none; }
+  .hours-table td { padding: 8px 4px; font-size: 13px; color: rgba(255,255,255,0.55); }
+  .hours-table td:last-child { text-align: right; color: rgba(255,255,255,0.8); font-weight: 600; }
+  .hours-table .closed { color: var(--red) !important; font-weight: 700; }
+
+  /* ===== CTA STRIP ===== */
+  .cta-section { background: var(--dark); padding: 72px 24px; text-align: center; }
+  .cta-section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 5.5vw, 60px);
+    font-weight: 900;
+    text-transform: uppercase;
+    color: white;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+  .cta-section p { font-size: 17px; color: rgba(255,255,255,0.6); margin-bottom: 36px; }
+  .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    color: var(--red);
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 16px 30px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+  .btn-ghost-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: white;
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 14px 26px;
+    border: 2px solid rgba(255,255,255,0.35);
+    border-radius: 4px;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-ghost-white:hover { border-color: white; background: rgba(255,255,255,0.07); }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #080808;
+    color: rgba(255,255,255,0.5);
+    padding: 56px 24px 28px;
+  }
+  .footer-inner { max-width: 1200px; margin: 0 auto; }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    margin-bottom: 28px;
+  }
+  .footer-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.38);
+    max-width: 300px;
+    margin: 12px 0 16px;
+  }
+  .footer-brand .logo { display: flex; }
+  .footer-col h4 {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: white;
+    margin-bottom: 18px;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .footer-col ul a { color: rgba(255,255,255,0.4); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  .footer-col ul a:hover { color: var(--red); }
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.25); }
+  .footer-links { display: flex; gap: 18px; }
+  .footer-links a { font-size: 12px; color: rgba(255,255,255,0.25); text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: rgba(255,255,255,0.5); }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .fade-up { animation: fadeUp 0.7s ease forwards; opacity: 0; }
+  .delay-1 { animation-delay: 0.1s; }
+  .delay-2 { animation-delay: 0.22s; }
+  .delay-3 { animation-delay: 0.38s; }
+  .delay-4 { animation-delay: 0.54s; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .hero-content { grid-template-columns: 1fr; }
+    .hero-card { display: none; }
+    .contact-layout { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .features-grid { grid-template-columns: 1fr 1fr; }
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; }
+    .hero-trust { flex-direction: column; gap: 14px; }
+    .nav-cta span.label { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  📍 3850 New Bern Ave Suite 100, Raleigh, NC 27610
+  &nbsp;|&nbsp;
+  Mon–Fri 9am–6pm &nbsp;·&nbsp; Sat 9am–3pm
+  &nbsp;|&nbsp;
+  <a href="tel:9194414735">(919) 441-4735</a>
+</div>
+
+<!-- Header — logo + call CTA only, no nav menu -->
+<header>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">🔧</div>
+      <div class="logo-text">
+        <span class="logo-name">Jr Sánchez Auto Service</span>
+        <span class="logo-sub">Expert Auto Repair · Raleigh, NC</span>
+      </div>
+    </a>
+    <a href="tel:9194414735" class="nav-cta">
+      📞 <span class="label">(919) 441-4735</span>
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge fade-up">⭐ Over 10 Years Serving Raleigh, NC</div>
+      <h1 class="fade-up delay-1">
+        Expert<br>
+        <span class="accent">Auto Repair</span><br>
+        Services
+      </h1>
+      <p class="hero-sub fade-up delay-2">
+        Get your vehicle running like new with our comprehensive repair services. At Jr Sánchez Auto Service, we're committed to exceptional customer service and keeping you safe on the road.
+      </p>
+      <div class="hero-actions fade-up delay-3">
+        <a href="#contact" class="btn-primary">📅 Book Now</a>
+        <a href="tel:9194414735" class="btn-outline">📞 (919) 441-4735</a>
+      </div>
+      <div class="hero-trust fade-up delay-4">
+        <div class="trust-item"><span class="ti">🛡️</span> Satisfaction Guarantee</div>
+        <div class="trust-item"><span class="ti">🔬</span> State-of-the-Art Equipment</div>
+        <div class="trust-item"><span class="ti">👨‍🔧</span> Experienced Technicians</div>
+      </div>
+    </div>
+    <!-- Hours card — visible on desktop -->
+    <div class="hero-card">
+      <h3>Hours of Operation</h3>
+      <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">9:00 AM – 6:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">9:00 AM – 6:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">9:00 AM – 6:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">9:00 AM – 6:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">9:00 AM – 6:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00 AM – 3:00 PM</span></div>
+      <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time hours-closed">Closed</span></div>
+      <div class="hero-card-phone">
+        <a href="tel:9194414735">📞 (919) 441-4735</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Strip -->
+<div class="features-strip">
+  <div class="features-grid">
+    <div class="feature-card">
+      <span class="feature-icon">🏆</span>
+      <span class="feature-title">10+ Years Experience</span>
+      <p class="feature-desc">Serving the Raleigh community with expert auto care for over a decade</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🛡️</span>
+      <span class="feature-title">Satisfaction Guarantee</span>
+      <p class="feature-desc">We'll make it right if you're not completely satisfied with our work</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">🔬</span>
+      <span class="feature-title">State-of-the-Art Equipment</span>
+      <p class="feature-desc">Modern diagnostic tools to find and fix issues quickly and efficiently</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">👨‍🔧</span>
+      <span class="feature-title">Expert Technicians</span>
+      <p class="feature-desc">Experienced mechanics committed to exceptional customer service</p>
+    </div>
+  </div>
+</div>
+
+<!-- About Section -->
+<section class="section about-section" id="about">
+  <div class="section-inner">
+    <p class="section-label">About Jr Sánchez Auto Service</p>
+    <h2 class="section-title">
+      Who We Are<br>
+      <span class="sub">Your Trusted Raleigh Auto Repair Shop</span>
+    </h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-card-img story-bg">🏆</div>
+        <div class="about-card-body">
+          <div class="about-card-title">Our Story</div>
+          <p>At Jr Sánchez Auto Service, we have been providing top-quality auto repair services to the community for over 10 years. Our experienced technicians are committed to delivering exceptional customer service and ensuring your vehicle is running smoothly.</p>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-img services-bg">🔧</div>
+        <div class="about-card-body">
+          <div class="about-card-title">Our Services</div>
+          <p>We offer a wide range of auto repair services, including oil changes, tire rotations, brake repairs, and more. Our team uses state-of-the-art equipment to diagnose and fix any issues with your vehicle quickly and efficiently.</p>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-img guarantee-bg">🛡️</div>
+        <div class="about-card-body">
+          <div class="about-card-title">Our Guarantee</div>
+          <p>At Jr Sánchez Auto Service, we stand behind our work. If you're not completely satisfied with our services, we'll do everything we can to make it right. Your safety and satisfaction are our top priorities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="section services-section" id="services">
+  <div class="section-inner">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">
+      Auto Repair<br>
+      <span class="sub">Services</span>
+    </h2>
+    <div class="services-grid">
+      <a href="#contact" class="service-card">
+        <div class="service-img">🛢️</div>
+        <div class="service-body">
+          <div class="service-name">Oil Changes</div>
+          <p class="service-desc">Routine oil changes maintain engine health by replacing old oil and filters, ensuring optimal performance and reducing engine wear.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">🔴</div>
+        <div class="service-body">
+          <div class="service-name">Brake Repairs</div>
+          <p class="service-desc">Expert brake services including inspections, pad replacements, rotor resurfacing, and fluid checks to keep your vehicle safe and stopping reliably.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">⚙️</div>
+        <div class="service-body">
+          <div class="service-name">Tire Rotations</div>
+          <p class="service-desc">Regular tire rotations extend tire life, improve fuel efficiency, and ensure even wear across all four tires for a smoother, safer ride.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">🔍</div>
+        <div class="service-body">
+          <div class="service-name">Vehicle Diagnostics</div>
+          <p class="service-desc">Using state-of-the-art diagnostic equipment, we quickly identify and address any issues with your vehicle to get you back on the road fast.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">🔩</div>
+        <div class="service-body">
+          <div class="service-name">Engine Repair</div>
+          <p class="service-desc">From minor tune-ups to major engine repairs, our experienced technicians restore your vehicle's performance and longevity.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">❄️</div>
+        <div class="service-body">
+          <div class="service-name">A/C Service</div>
+          <p class="service-desc">Keep your vehicle cool year-round with our A/C diagnostics, refrigerant recharging, and component repair services for maximum comfort.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">⚡</div>
+        <div class="service-body">
+          <div class="service-name">Electrical Services</div>
+          <p class="service-desc">Battery testing, alternator repairs, wiring diagnostics, and lighting fixes — we address all electrical issues to keep your vehicle running reliably.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+      <a href="#contact" class="service-card">
+        <div class="service-img">🔧</div>
+        <div class="service-body">
+          <div class="service-name">Preventive Maintenance</div>
+          <p class="service-desc">Protect your investment with comprehensive maintenance checks, fluid replacements, and inspections to catch problems before they become costly repairs.</p>
+          <span class="service-link">Book Now →</span>
+        </div>
+      </a>
+    </div>
+    <div class="services-cta">
+      <a href="#contact" class="btn-primary">📅 Book a Service</a>
+      <a href="tel:9194414735" class="btn-outline" style="border-color:var(--mid-gray);color:var(--black);">📞 Call for a Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section contact-section" id="contact">
+  <div class="section-inner">
+    <p class="section-label">Contact Us</p>
+    <h2 class="section-title">
+      Request<br>
+      <span class="sub">A Quote</span>
+    </h2>
+    <div class="contact-layout">
+      <div>
+        <p style="color:rgba(255,255,255,0.5); font-size:15px; margin-bottom:28px; line-height:1.8;">
+          Send us a message letting us know what is going on with your vehicle, and we will get back to you soon with a quote.
+        </p>
+        <!-- Posts to contact.php -->
+        <form class="contact-form" id="contactForm" action="contact.php" method="POST" novalidate>
+          <div>
+            <label class="form-label" for="name">Your Name *</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="First and last name" required>
+          </div>
+          <div>
+            <label class="form-label" for="email">Email Address *</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required>
+          </div>
+          <div>
+            <label class="form-label" for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="(919) 000-0000">
+          </div>
+          <div>
+            <label class="form-label" for="vehicle">Vehicle &amp; Issue *</label>
+            <textarea id="vehicle" name="vehicle" class="form-textarea" placeholder="Year, make, model, and what's going on with your car..." required></textarea>
+          </div>
+          <div id="formMsg" class="form-msg"></div>
+          <button type="submit" class="form-submit" id="formSubmit">Send Message →</button>
+          <p style="font-size:11px; color:rgba(255,255,255,0.22); line-height:1.6; margin-top:4px;">
+            Your information is kept private and will only be used to respond to your inquiry.
+          </p>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div class="contact-block">
+          <h4>Come See Us</h4>
+          <a href="https://maps.google.com/?q=3850+New+Bern+Avenue+Suite+100+Raleigh+NC+27610" target="_blank" rel="noopener">
+            📍 3850 New Bern Avenue, Suite 100<br>
+            Raleigh, North Carolina 27610
+          </a>
+        </div>
+        <div class="contact-block">
+          <h4>Call Us</h4>
+          <a href="tel:9194414735" class="phone-big">(919) 441-4735</a>
+        </div>
+        <div class="contact-block">
+          <h4>Hours of Operation</h4>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr><td>Saturday</td><td>9:00 AM – 3:00 PM</td></tr>
+            <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+          </table>
+        </div>
+        <div>
+          <a href="https://maps.google.com/?q=3850+New+Bern+Avenue+Suite+100+Raleigh+NC+27610" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex;">
+            🗺️ Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Strip -->
+<section class="cta-section">
+  <h2>Ready to Book?</h2>
+  <p>We can't wait to get your vehicle running like new again.</p>
+  <div class="cta-actions">
+    <a href="#contact" class="btn-white">📅 Book Now</a>
+    <a href="tel:9194414735" class="btn-ghost-white">📞 (919) 441-4735</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:4px;">
+          <div class="logo-icon" style="width:38px;height:38px;font-size:18px;">🔧</div>
+          <div class="logo-text" style="margin-left:10px;">
+            <span class="logo-name" style="font-size:17px;">Jr Sánchez Auto Service</span>
+            <span class="logo-sub">Raleigh, NC</span>
+          </div>
+        </div>
+        <p>Expert auto repair services in Raleigh, NC. Over 10 years of experience keeping our community's vehicles safe and running smoothly.</p>
+        <a href="tel:9194414735" style="color:var(--red); text-decoration:none; font-family:var(--font-display); font-size:18px; font-weight:900;">
+          (919) 441-4735
+        </a>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Oil Changes</a></li>
+          <li><a href="#services">Brake Repairs</a></li>
+          <li><a href="#services">Tire Rotations</a></li>
+          <li><a href="#services">Engine Repair</a></li>
+          <li><a href="#services">Diagnostics</a></li>
+          <li><a href="#services">A/C Service</a></li>
+          <li><a href="#services">Electrical</a></li>
+          <li><a href="#services">Preventive Maintenance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2025 Jr Sánchez Auto Service &mdash; All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll-triggered animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.07 });
+
+  document.querySelectorAll('.service-card, .about-card, .feature-card').forEach((el, i) => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(22px)';
+    el.style.transition = `opacity 0.5s ease ${i * 0.06}s, transform 0.5s ease ${i * 0.06}s`;
+    observer.observe(el);
+  });
+
+  // AJAX form submission — posts to contact.php
+  const form = document.getElementById('contactForm');
+  const msgEl = document.getElementById('formMsg');
+  const submitBtn = document.getElementById('formSubmit');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    msgEl.className = 'form-msg';
+    msgEl.textContent = '';
+
+    // Client-side validation
+    const name    = form.name.value.trim();
+    const email   = form.email.value.trim();
+    const vehicle = form.vehicle.value.trim();
+    const emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!name) { showMsg('error', 'Please enter your name.'); return; }
+    if (!emailRx.test(email)) { showMsg('error', 'Please enter a valid email address.'); return; }
+    if (!vehicle) { showMsg('error', 'Please describe your vehicle and issue.'); return; }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    const data = new FormData(form);
+
+    fetch('contact.php', {
+      method: 'POST',
+      body: data
+    })
+    .then(res => res.json())
+    .then(json => {
+      if (json.success) {
+        showMsg('success', '✓ Message sent! We\'ll get back to you with a quote soon.');
+        form.reset();
+      } else {
+        showMsg('error', json.message || 'Something went wrong. Please call us at (919) 441-4735.');
+      }
+    })
+    .catch(() => {
+      showMsg('error', 'Unable to send. Please call us directly at (919) 441-4735.');
+    })
+    .finally(() => {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send Message →';
+    });
+  });
+
+  function showMsg(type, text) {
+    msgEl.className = 'form-msg ' + type;
+    msgEl.textContent = text;
+    msgEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+</script>
+</body>
+</html>
